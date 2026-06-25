@@ -1,0 +1,13 @@
+.leaflet-container {
+  height: 600px;
+  width: 100%;
+  z-index: 1;
+}
+
+.leaflet-interactive {
+  cursor: grab !important;
+}
+
+.leaflet-dragging .leaflet-interactive {
+  cursor: grabbing !important;
+}
